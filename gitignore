@@ -1,0 +1,39 @@
+# Binários compilados
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Binários de teste
+*.test
+
+# Output de coverage
+*.out
+
+# Diretórios de dependências
+vendor/
+
+# Arquivos de configuração do Go
+go.work
+go.work.sum
+
+# Binários compilados do projeto
+cep-lookup
+desafio-multithreading
+
+# Arquivos temporários
+*.tmp
+*.log
+
+# IDEs e editores
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Arquivos de teste/demo
+test-parallel
+demo-parallel
